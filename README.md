@@ -13,15 +13,15 @@
 <!-- SOCIAL CONNECTIONS -->
 
 <a href="https://linkedin.com/in/akhilesh112606">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:akhilesh112606@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=akhilesh112606&style=for-the-badge&color=00F7F7&label=PROFILE+VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=DaraNithin25&style=for-the-badge&color=00F7F7&label=PROFILE+VISITORS" alt="Profile Visitors"/>
 
 </div>
 
@@ -31,7 +31,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation"/>
 
 Hey there! I'm **Nithin** 👋
 
@@ -77,23 +77,23 @@ A passionate developer from **India 🇮🇳**, who loves turning complex proble
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="Frontend skills"/>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&theme=dark" alt="Backend skills"/>
 
 ### 🗄️ Database & Cloud
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,docker&theme=dark" alt="Database and cloud skills"/>
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c&theme=dark" alt="Programming languages"/>
 
 ### 🛠️ Tools I Use
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" alt="Development tools"/>
 
 </div>
 
@@ -107,11 +107,15 @@ A passionate developer from **India 🇮🇳**, who loves turning complex proble
 
 ### ⚖️ JUSTICE AI
 
-<img src="https://img.shields.io/badge/PROJECT-JUSTICE_AI-7B42F6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/PROJECT-JUSTICE_AI-7B42F6?style=for-the-badge&logo=github&logoColor=white" alt="JUSTICE AI"/>
 
 **Building technology with a purpose.**
 
 An ongoing project that reflects my interest in artificial intelligence and real-world problem solving.
+
+<a href="https://github.com/DaraNithin25">
+<img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
+</a>
 
 </div>
 
@@ -123,13 +127,13 @@ An ongoing project that reflects my interest in artificial intelligence and real
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akhilesh112606&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&icon_color=7B42F6&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DaraNithin25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&icon_color=7B42F6&text_color=FFFFFF" alt="GitHub Stats"/>
 
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=akhilesh112606&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=7B42F6&fire=FF6B6B&currStreakLabel=00F7F7"/>
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=DaraNithin25&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=7B42F6&fire=FF6B6B&currStreakLabel=00F7F7" alt="GitHub Streak"/>
 
 <br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhilesh112606&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&text_color=FFFFFF"/>
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaraNithin25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&text_color=FFFFFF" alt="Top Languages"/>
 
 </div>
 
@@ -141,7 +145,7 @@ An ongoing project that reflects my interest in artificial intelligence and real
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akhilesh112606&bg_color=0D1117&color=00F7F7&line=7B42F6&point=FFFFFF&area=true&hide_border=true&custom_title=Nithin's%20Contribution%20Journey"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DaraNithin25&bg_color=0D1117&color=00F7F7&line=7B42F6&point=FFFFFF&area=true&hide_border=true&custom_title=Nithin's%20Contribution%20Journey" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -153,7 +157,11 @@ An ongoing project that reflects my interest in artificial intelligence and real
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/akhilesh112606/akhilesh112606/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+</picture>
 
 </div>
 
@@ -165,7 +173,7 @@ An ongoing project that reflects my interest in artificial intelligence and real
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="90%"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="90%" alt="Developer Quote"/>
 
 </div>
 
@@ -180,11 +188,11 @@ An ongoing project that reflects my interest in artificial intelligence and real
 **Have an idea? Let's turn it into reality!**
 
 <a href="https://linkedin.com/in/akhilesh112606">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:akhilesh112606@gmail.com">
-<img src="https://img.shields.io/badge/Send_me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Send_me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -193,9 +201,11 @@ An ongoing project that reflects my interest in artificial intelligence and real
 
 </div>
 
+---
+
 <!-- ═══════════════ FOOTER ═══════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,50:2878D0,100:7B42F6&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,50:2878D0,100:7B42F6&height=130&section=footer" alt="Footer"/>
 
 <div align="center">
 
