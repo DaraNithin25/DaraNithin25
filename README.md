@@ -1,214 +1,167 @@
- <div align="center">
-
-<!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,50:2878D0,100:7B42F6&height=220&section=header&text=NITHIN&fontSize=85&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=18&descAlignY=60"/>
-
-<!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=00F7F7&center=true&vCenter=true&width=750&height=60&lines=Full+Stack+Developer+%F0%9F%92%BB;Building+JUSTICE+AI+%F0%9F%9A%80;LeetCode+Enthusiast+%F0%9F%8E%AF;MERN+Stack+Explorer+%E2%9A%A1;Turning+Ideas+Into+Reality+%F0%9F%8C%9F" alt="Typing Animation"/>
-
+<div align="center">
+<!-- ═══════════════ CYBERPUNK GAMING HEADER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:00FF9C,65:00D9FF,100:7B2CFF&height=230&section=header&text=NITHIN&fontSize=90&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=⚡%20DEVELOPER%20%7C%20GAMER%20%7C%20INNOVATOR%20⚡&descSize=17&descAlignY=62"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=900&color=00FF9C&center=true&vCenter=true&width=750&height=55&lines=%3E+INITIALIZING+DEVELOPER+MODE...;%3E+FULL+STACK+DEVELOPER+%F0%9F%92%BB;%3E+BUILDING+JUSTICE+AI+%F0%9F%A4%96;%3E+SOLVING+PROBLEMS+LIKE+A+PRO+%F0%9F%8E%AF;%3E+LEVELING+UP+EVERY+DAY+%E2%9A%A1" alt="Gaming terminal animation"/>
 <br/>
-
-<!-- SOCIAL CONNECTIONS -->
-
+<a href="https://github.com/DaraNithin25">
+<img src="https://img.shields.io/badge/GITHUB-00FF9C?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+</a>
 <a href="https://linkedin.com/in/akhilesh112606">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
 </a>
 <a href="mailto:akhilesh112606@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-7B2CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=DaraNithin25&style=for-the-badge&color=00F7F7&label=PROFILE+VISITORS" alt="Profile Visitors"/>
-
+<img src="https://komarev.com/ghpvc/?username=DaraNithin25&style=for-the-badge&color=00FF9C&label=PROFILE+VISITORS" alt="Profile visitors"/>
 </div>
 
----
+## 🟢 PLAYER PROFILE
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer coding animation"/>
 
-## 🧑‍💻 About Me
+- **PLAYER:** NITHIN
+- **LOCATION:** INDIA 🇮🇳
+- **CLASS:** FULL STACK DEVELOPER
+- **CURRENT_MISSION:** JUSTICE AI
+- **SPECIALIZATION:** MERN STACK · SYSTEM DESIGN · PROBLEM SOLVING
+- **INTERESTS:** ARTIFICIAL INTELLIGENCE · WEB DEVELOPMENT
+- **STATUS:** ALWAYS LEARNING
 
-<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation"/>
-
-Hey there! I'm **Nithin** 👋
-
-A passionate developer from **India 🇮🇳**, who loves turning complex problems into creative solutions.
-
-- 🔭 Currently building **JUSTICE AI**
-- 🌱 Exploring **MERN Stack & System Design**
-- 💡 Interested in **AI/ML and Web Development**
-- 🎯 Passionate about **Problem Solving**
-- 🧠 Always curious to learn something new
-- ⚡ Fun fact: Bugs in my head never make me sleep ^_^
+### ⚡ ACTIVE LOGS
+- 🎮 Turning ideas into real-world applications.
+- 🚀 Building JUSTICE AI.
+- 💻 Exploring the MERN ecosystem.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🤖 Exploring AI and Machine Learning.
+- ⚡ Always ready for the next coding challenge.
 
 <br clear="right"/>
 
-> 💭 *"Great things are built one line of code at a time."*
+> "Don't just play the game. Build the game."
 
----
-
-<!-- ═══════════════ CURRENT JOURNEY ═══════════════ -->
-
-## 🚀 My Developer Journey
+## 🎯 CURRENT MISSIONS
 
 <div align="center">
 
-| 🎯 Category | ✨ Current Focus |
-|:---|:---|
-| 🔭 Building | JUSTICE AI |
-| 🌱 Learning | MERN Stack |
-| 🧩 Exploring | System Design |
-| 💻 Practicing | Data Structures & Algorithms |
-| 🤖 Interested In | Artificial Intelligence |
-| 🌍 Goal | Build impactful real-world applications |
+| MISSION | STATUS |
+| :--- | :--- |
+| ⚖️ Build JUSTICE AI | 🔄 In Progress |
+| 🌐 Master MERN Stack | 🔄 Learning |
+| 🧩 Practice DSA | 🔄 Ongoing |
+| 🏗️ Explore System Design | 🔄 Learning |
+| 🤖 Explore AI / ML | 🔄 Exploring |
 
 </div>
 
----
-
-<!-- ═══════════════ TECH ARSENAL ═══════════════ -->
-
-## ⚔️ My Tech Arsenal
+## ⚔️ TECH SKILL TREE
 
 <div align="center">
 
-### 🎨 Frontend Development
+### 🟢 FRONTEND SKILLS
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="Frontend skills"/>
+### 🔵 BACKEND SKILLS
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&theme=dark" alt="Backend technologies"/>
 
-### ⚙️ Backend Development
+### 🟣 DATABASE & CLOUD
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,docker&theme=dark" alt="Database and cloud technologies"/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&theme=dark" alt="Backend skills"/>
-
-### 🗄️ Database & Cloud
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,docker&theme=dark" alt="Database and cloud skills"/>
-
-### 💻 Programming Languages
-
+### 🔥 PROGRAMMING LANGUAGES
 <img src="https://skillicons.dev/icons?i=python,cpp,c&theme=dark" alt="Programming languages"/>
 
-### 🛠️ Tools I Use
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" alt="Development tools"/>
+### 🛠️ DEVELOPER TOOLKIT
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" alt="Developer tools"/>
 
 </div>
 
----
-
-<!-- ═══════════════ FEATURED PROJECT ═══════════════ -->
-
-## 🌟 Featured Project
+## 🏆 FEATURED PROJECTS
 
 <div align="center">
 
 ### ⚖️ JUSTICE AI
+<img src="https://img.shields.io/badge/PROJECT-JUSTICE_AI-00FF9C?style=for-the-badge&logo=github&logoColor=black" alt="JUSTICE AI badge"/>
 
-<img src="https://img.shields.io/badge/PROJECT-JUSTICE_AI-7B42F6?style=for-the-badge&logo=github&logoColor=white" alt="JUSTICE AI"/>
-
-**Building technology with a purpose.**
-
-An ongoing project that reflects my interest in artificial intelligence and real-world problem solving.
+Building technology with a purpose.  
+An ongoing project inspired by artificial intelligence and real-world problem solving.
 
 <a href="https://github.com/DaraNithin25">
-<img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-7B2CFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
 </a>
 
 </div>
+<!-- Add more project cards when you have additional public repositories. -->
 
----
-
-<!-- ═══════════════ GITHUB STATISTICS ═══════════════ -->
-
-## 📊 GitHub Analytics
+## 🏅 GITHUB TROPHY ROOM
 
 <div align="center">
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=DaraNithin25&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub trophies"/>
+</div>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DaraNithin25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&icon_color=7B42F6&text_color=FFFFFF" alt="GitHub Stats"/>
+## 📊 PLAYER STATISTICS
 
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=DaraNithin25&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=7B42F6&fire=FF6B6B&currStreakLabel=00F7F7" alt="GitHub Streak"/>
-
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DaraNithin25&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00FF9C&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub statistics"/>
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=DaraNithin25&theme=chartreuse-dark&hide_border=true&background=050505&stroke=00FF9C&ring=7B2CFF&fire=00D9FF&currStreakLabel=00FF9C" alt="GitHub streak"/>
 <br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaraNithin25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&text_color=FFFFFF" alt="Top Languages"/>
-
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaraNithin25&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00FF9C&text_color=FFFFFF" alt="Top programming languages"/>
 </div>
 
----
+## 🧩 LEETCODE CHALLENGE ZONE
 
-<!-- ═══════════════ CONTRIBUTION GRAPH ═══════════════ -->
-
-## 📈 My Coding Activity
+## 🧩 LEETCODE CHALLENGE ZONE
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DaraNithin25&bg_color=0D1117&color=00F7F7&line=7B42F6&point=FFFFFF&area=true&hide_border=true&custom_title=Nithin's%20Contribution%20Journey" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
-<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
-
-## 🐍 Watch My Contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
-</picture>
-
-</div>
-
----
-
-<!-- ═══════════════ DEVELOPER QUOTE ═══════════════ -->
-
-## 💭 Developer Inspiration
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="90%" alt="Developer Quote"/>
-
-</div>
-
----
-
-<!-- ═══════════════ CONNECT ═══════════════ -->
-
-## 🤝 Let's Connect & Build Something Amazing!
-
-<div align="center">
-
-**Have an idea? Let's turn it into reality!**
-
-<a href="https://linkedin.com/in/akhilesh112606">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://leetcode.com/u/daranithin/">
+<img src="https://leetcard.jacoblin.cool/daranithin?theme=dark&font=Fira%20Code&ext=contest" width="90%" alt="LeetCode statistics for daranithin"/>
 </a>
-
-<a href="mailto:akhilesh112606@gmail.com">
-<img src="https://img.shields.io/badge/Send_me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
 <br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7F7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%99;Keep+Learning.+Keep+Building.+%F0%9F%9A%80;See+you+in+the+next+commit!+%E2%9C%A8" alt="Footer Animation"/>
-
+<a href="https://leetcode.com/u/daranithin/">
+<img src="https://img.shields.io/badge/LEETCODE_PROFILE-daranithin-00FF9C?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile badge"/>
+</a>
+<a href="https://leetcode.com/problemset/">
+<img src="https://img.shields.io/badge/DAILY_CHALLENGE-UNLOCK_YOUR_POTENTIAL-7B2CFF?style=for-the-badge&logo=leetcode&logoColor=white" alt="Daily challenge"/>
+</a>
 </div>
 
----
-
-<!-- ═══════════════ FOOTER ═══════════════ -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,50:2878D0,100:7B42F6&height=130&section=footer" alt="Footer"/>
+## 📈 CONTRIBUTION POWER
 
 <div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DaraNithin25&bg_color=050505&color=00FF9C&line=7B2CFF&point=00D9FF&area=true&hide_border=true&custom_title=NITHIN'S%20CODING%20ACTIVITY" alt="Contribution activity graph"/>
+</div>
 
-**© Nithin | Crafted with 💙 and lots of ☕**
+## 🐍 CONTRIBUTION SNAKE
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/DaraNithin25/DaraNithin25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+</div>
+
+## 💬 DEVELOPER WISDOM
+
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="90%" alt="Random developer quote"/>
+</div>
+
+## 🤝 CONNECT WITH THE PLAYER
+
+<div align="center">
+Ready to collaborate, create and build something awesome?
+<br/><br/>
+<a href="https://github.com/DaraNithin25">
+<img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-00FF9C?style=for-the-badge&logo=github&logoColor=black" alt="Follow on GitHub"/>
+</a>
+<a href="https://linkedin.com/in/akhilesh112606">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="Connect on LinkedIn"/>
+</a>
+<a href="mailto:akhilesh112606@gmail.com">
+<img src="https://img.shields.io/badge/SEND_EMAIL-7B2CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email"/>
+</a>
+<br/><br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=SYSTEM+STATUS%3A+ONLINE+%E2%9C%85;KEEP+CODING.+KEEP+EVOLVING.+%E2%9A%A1;THANKS+FOR+VISITING%2C+PLAYER!+%F0%9F%8E%AE" alt="Gaming footer animation"/>
+</div>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:00FF9C,65:00D9FF,100:7B2CFF&height=140&section=footer" alt="Footer wave"/>
+
+© Nithin | GAME ON. CODE ON. LEVEL UP. 🎮
 </div>
