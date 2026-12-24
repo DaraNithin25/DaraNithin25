@@ -56,27 +56,16 @@
 
 ## 🚀 Featured Projects
 
-### 🤖 [AI Career & Resume Analyzer](https://github.com/DaraNithin25/ai-career-resume-analyzer)
-An AI-assisted career toolkit that analyzes resumes, compares them with job descriptions, identifies skill gaps, and provides career-development recommendations.
-
-**Built with:** React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL, OpenAI API.
-
 ### 🏛️ [Smart Ration Queue](https://github.com/DaraNithin25/smart-ration-queue-frontend)
-A full-stack appointment and queue management system for Public Distribution System (PDS) fair-price shops, supporting beneficiary bookings and shop administration.
+A full-stack appointment and queue management system for Public Distribution System (PDS) fair-price shops. Beneficiaries can book ration collection slots, while dealers and administrators manage bookings and shop capacity.
 
 **Built with:** React, Vite, Tailwind CSS, Java, Spring Boot, MySQL.  
 [Backend repository](https://github.com/DaraNithin25/smart-ration-queue-backend)
 
-### 🎓 [Faculty Management System](https://github.com/DaraNithin25/faculty-management-frontend)
-A faculty management application with a separate frontend and backend codebase.
+### 🤖 [AI Career & Resume Analyzer](https://github.com/DaraNithin25/ai-career-resume-analyzer)
+An AI-assisted career toolkit that analyzes PDF/DOCX resumes, compares them with job descriptions, highlights skill gaps, and provides actionable feedback and career-development recommendations.
 
-[Frontend](https://github.com/DaraNithin25/faculty-management-frontend) · [Backend](https://github.com/DaraNithin25/faculty-management-backend)
-
-### 🌐 [Personal Portfolio](https://github.com/DaraNithin25/nithin-portfolio)
-A personal portfolio website built with React, TypeScript, and Vite.
-
-### 🔗 [SkillBridge](https://github.com/DaraNithin25/SkillBridge)
-Explore the repository and its latest development.
+**Built with:** React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL, OpenAI API.
 
 ---
 
