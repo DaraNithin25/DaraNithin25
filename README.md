@@ -10,6 +10,7 @@
   <p>
     <a href="https://github.com/DaraNithin25">GitHub</a> ·
     <a href="https://leetcode.com/u/daranithin/">LeetCode</a>
+    <a href="https://leetcode.com/u/daranithin/](https://www.linkedin.com/in/dara-nithin/">LinkedIn</a>
   </p>
 </div>
 
