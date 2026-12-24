@@ -56,11 +56,10 @@
 
 ## 🚀 Featured Projects
 
-### 🏛️ [Smart Ration Queue](https://github.com/DaraNithin25/smart-ration-queue-frontend)
-A full-stack appointment and queue management system for Public Distribution System (PDS) fair-price shops. Beneficiaries can book ration collection slots, while dealers and administrators manage bookings and shop capacity.
+### 🛍️ [Forma — Full-Stack E-Commerce](https://github.com/DaraNithin25/forma-ecommerce)
+A full-stack commerce application with a responsive storefront, product search and filtering, JWT-based authentication, role-protected product management, and order placement with transactional inventory updates.
 
-**Built with:** React, Vite, Tailwind CSS, Java, Spring Boot, MySQL.  
-[Backend repository](https://github.com/DaraNithin25/smart-ration-queue-backend)
+**Built with:** React, Vite, Tailwind CSS, Java 21, Spring Boot, Spring Security, PostgreSQL, Docker.
 
 ### 🤖 [AI Career & Resume Analyzer](https://github.com/DaraNithin25/ai-career-resume-analyzer)
 An AI-assisted career toolkit that analyzes PDF/DOCX resumes, compares them with job descriptions, highlights skill gaps, and provides actionable feedback and career-development recommendations.
