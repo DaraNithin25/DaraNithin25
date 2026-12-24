@@ -18,7 +18,7 @@
 ## 👨‍💻 About Me
 
 - 💻 Interested in full-stack development, backend engineering, and applied AI.
-- 🚀 Building projects with React, TypeScript, Python, Java, and modern backend frameworks.
+- 🚀 Building projects with React, Python, Java, and modern backend frameworks.
 - 🧠 Continuously improving my problem-solving, data structures, and software design skills.
 - 🤝 Open to learning, collaboration, and building useful products.
 
